@@ -11,11 +11,11 @@ const serif = Instrument_Serif({ subsets: ["latin"], weight: "400", style: ["nor
 
 export const metadata: Metadata = {
   title: "Joseph Yared — AI Engineer",
-  description: "Joseph Yared is an AI engineer who builds for people. Work, experiments, and writing.",
+  description: "Joseph Yared is an AI engineer working on voice, vision, and the systems underneath.",
   metadataBase: new URL("https://www.josephyared.com"),
   openGraph: {
     title: "Joseph Yared — AI Engineer",
-    description: "Joseph Yared is an AI engineer who builds for people.",
+    description: "Joseph Yared is an AI engineer working on voice, vision, and the systems underneath.",
     url: "https://www.josephyared.com",
     siteName: "Joseph Yared",
     type: "website",

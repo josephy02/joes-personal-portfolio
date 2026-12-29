@@ -2,6 +2,7 @@ import Link from "next/link"
 
 import { Reveal } from "@/components/reveal"
 import { PlaceholderArt } from "@/components/placeholder-art"
+import { articles } from "@/lib/articles"
 import { experiences } from "@/lib/content"
 
 export default function WorkPage() {
@@ -12,7 +13,7 @@ export default function WorkPage() {
       <section className="pb-14 pt-14 md:pb-20 md:pt-24">
         <Reveal>
           <h1 className="max-w-[860px] text-balance font-serif text-[2.6rem] leading-[1.08] tracking-[-0.01em] md:text-[3.75rem]">
-            Hi. I&apos;m Joseph. I Build AI for People.
+            Joseph Yared is an AI engineer working on voice, vision, and the systems underneath.
           </h1>
         </Reveal>
         <Reveal delay={0.1} className="mt-10 grid gap-5 text-sm sm:grid-cols-[minmax(0,220px)_minmax(0,420px)] sm:gap-12">
@@ -48,6 +49,7 @@ export default function WorkPage() {
                   →
                 </span>
               </p>
+              <h2 className="mt-1 font-serif text-2xl leading-tight md:text-[1.75rem]">{articles[e.slug].headline}</h2>
             </Link>
           </Reveal>
         ))}
