@@ -1,7 +1,7 @@
 import Link from "next/link"
 
 import { Reveal } from "@/components/reveal"
-import { CoverArt } from "@/components/cover-art"
+import { LogoTile } from "@/components/logo-tile"
 import { articles } from "@/lib/articles"
 import { experiences } from "@/lib/content"
 
@@ -15,7 +15,7 @@ export default function WorkPage() {
           <h1 className="max-w-[860px] text-balance font-serif text-[2.6rem] leading-[1.08] tracking-[-0.01em] md:text-[3.75rem]">
             Joseph Yared
           </h1>
-          <p className="mt-4 text-lg text-dim">Always learning, mostly by building agentic systems.</p>
+          <p className="mt-4 text-lg text-dim">A lifelong learner with a passion for building agentic systems.</p>
         </Reveal>
         <Reveal delay={0.1} className="mt-10 grid gap-5 text-sm sm:grid-cols-[minmax(0,220px)_minmax(0,420px)] sm:gap-12">
           <div>
@@ -37,9 +37,10 @@ export default function WorkPage() {
         {experiences.map((e, i) => (
           <Reveal key={e.slug} delay={i === 0 ? 0.15 : 0}>
             <Link href={`/work/${e.slug}`} className="group block">
-              <CoverArt
+              <LogoTile
                 slug={e.slug}
-                className="aspect-[4/3] transition-[filter,transform] duration-700 ease-out group-hover:brightness-[1.04] sm:aspect-[16/9] lg:aspect-[2/1]"
+                name={e.company}
+                className="aspect-[4/3] sm:aspect-[16/9] lg:aspect-[2/1]"
               />
               <p className="mt-3 flex items-baseline gap-2 text-sm">
                 <span>{e.company}</span>

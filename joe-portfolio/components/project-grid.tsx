@@ -1,5 +1,5 @@
 import Link from "next/link"
-import { CoverArt } from "@/components/cover-art"
+import { LogoTile } from "@/components/logo-tile"
 import type { Project } from "@/lib/content"
 
 export function ProjectGrid({ projects, placeholders = 0 }: { projects: Project[]; placeholders?: number }) {
@@ -7,9 +7,10 @@ export function ProjectGrid({ projects, placeholders = 0 }: { projects: Project[
     <div className="grid gap-x-6 gap-y-12 sm:grid-cols-2">
       {projects.map((p) => (
         <Link key={p.slug} href={`/work/${p.slug}`} className="group block">
-          <CoverArt
+          <LogoTile
             slug={p.slug}
-            className="aspect-[4/3] transition-[filter] duration-500 group-hover:brightness-[1.05]"
+            name={p.name}
+            className="aspect-[4/3]"
           />
           <p className="mt-3 text-sm font-medium">{p.name}</p>
           <p className="mt-0.5 text-sm text-dim">{p.description}</p>
