@@ -15,6 +15,7 @@ export default function WorkPage() {
           <h1 className="max-w-[860px] text-balance font-serif text-[2.6rem] leading-[1.08] tracking-[-0.01em] md:text-[3.75rem]">
             Joseph Yared
           </h1>
+          <p className="mt-4 text-lg text-dim">Always learning, mostly by building agentic systems.</p>
         </Reveal>
         <Reveal delay={0.1} className="mt-10 grid gap-5 text-sm sm:grid-cols-[minmax(0,220px)_minmax(0,420px)] sm:gap-12">
           <div>
