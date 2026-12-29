@@ -13,7 +13,7 @@ export default function WorkPage() {
       <section className="pb-14 pt-14 md:pb-20 md:pt-24">
         <Reveal>
           <h1 className="max-w-[860px] text-balance font-serif text-[2.6rem] leading-[1.08] tracking-[-0.01em] md:text-[3.75rem]">
-            Joseph Yared is an AI engineer working on voice, vision, and the systems underneath.
+            Joseph Yared
           </h1>
         </Reveal>
         <Reveal delay={0.1} className="mt-10 grid gap-5 text-sm sm:grid-cols-[minmax(0,220px)_minmax(0,420px)] sm:gap-12">
