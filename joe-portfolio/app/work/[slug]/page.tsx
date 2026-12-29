@@ -3,7 +3,7 @@ import Link from "next/link"
 import { notFound } from "next/navigation"
 
 import { ArticleBody } from "@/components/article-body"
-import { PlaceholderArt } from "@/components/placeholder-art"
+import { CoverArt } from "@/components/cover-art"
 import { articles } from "@/lib/articles"
 import { experiences, findWork, projects } from "@/lib/content"
 
@@ -72,7 +72,7 @@ export default async function WorkDetailPage({ params }: { params: Params }) {
         </dl>
       </header>
 
-      <PlaceholderArt label={name} background={work.item.art} className="mb-16 mt-12 aspect-[4/3] sm:aspect-[2/1] md:mb-20" />
+      <CoverArt slug={slug} className="mb-16 mt-12 aspect-[4/3] sm:aspect-[2/1] md:mb-20" />
 
       <ArticleBody article={article} />
 

@@ -15,7 +15,6 @@ export const experiences = [
   {
     slug: "t-mobile",
     status: "Ongoing",
-    art: "linear-gradient(135deg, #E7A3C6 0%, #D24C8F 45%, #9C1F5E 100%)",
     title: "AI Engineer",
     company: "T-Mobile",
     location: "Bellevue, WA",
@@ -25,7 +24,6 @@ export const experiences = [
   {
     slug: "sk-hynix",
     status: "Shipped 2025",
-    art: "linear-gradient(160deg, #EDB57A 0%, #D9773A 50%, #9C83C9 100%)",
     title: "AI/ML Engineer (Contract)",
     company: "SK hynix",
     location: "San Jose, CA",
@@ -35,7 +33,6 @@ export const experiences = [
   {
     slug: "stealth-startup",
     status: "Founded 2024",
-    art: "linear-gradient(150deg, #9CC4B8 0%, #4E8D7D 55%, #24504A 100%)",
     title: "Founder",
     company: "Stealth Startup",
     location: "Seattle, WA",
@@ -45,7 +42,6 @@ export const experiences = [
   {
     slug: "university-of-washington",
     status: "Research 2024",
-    art: "linear-gradient(140deg, #B9ABE3 0%, #7B67C2 55%, #3F2F7E 100%)",
     title: "Computer Vision Researcher Engineer",
     company: "University of Washington",
     location: "Seattle, WA",
@@ -71,7 +67,6 @@ export const projects = [
     slug: "vetted",
     name: "Vetted",
     status: "2026",
-    art: "linear-gradient(150deg, #B8B6F2 0%, #6462D6 50%, #2C2A78 100%)",
     description: "Checks that a vendor is real, and what independent sources say about it.",
     tags: ["TypeScript", "Next.js", "Exa", "Claude"],
   },

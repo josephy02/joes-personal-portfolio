@@ -1,7 +1,7 @@
 import Link from "next/link"
 
 import { Reveal } from "@/components/reveal"
-import { PlaceholderArt } from "@/components/placeholder-art"
+import { CoverArt } from "@/components/cover-art"
 import { articles } from "@/lib/articles"
 import { experiences } from "@/lib/content"
 
@@ -36,9 +36,8 @@ export default function WorkPage() {
         {experiences.map((e, i) => (
           <Reveal key={e.slug} delay={i === 0 ? 0.15 : 0}>
             <Link href={`/work/${e.slug}`} className="group block">
-              <PlaceholderArt
-                label={e.company}
-                background={e.art}
+              <CoverArt
+                slug={e.slug}
                 className="aspect-[4/3] transition-[filter,transform] duration-700 ease-out group-hover:brightness-[1.04] sm:aspect-[16/9] lg:aspect-[2/1]"
               />
               <p className="mt-3 flex items-baseline gap-2 text-sm">
