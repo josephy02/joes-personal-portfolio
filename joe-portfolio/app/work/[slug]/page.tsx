@@ -3,6 +3,7 @@ import Link from "next/link"
 import { notFound } from "next/navigation"
 import type { ComponentType } from "react"
 
+import { HardPerfArticle } from "@/components/articles/hardperf"
 import { SKHynixArticle } from "@/components/articles/sk-hynix"
 import { StartupArticle } from "@/components/articles/stealth-startup"
 import { TMobileArticle } from "@/components/articles/t-mobile"
@@ -20,6 +21,7 @@ const bodies: Record<string, ComponentType> = {
   "stealth-startup": StartupArticle,
   "university-of-washington": UWArticle,
   vetted: VettedArticle,
+  hardperf: HardPerfArticle,
 }
 
 export function generateStaticParams() {

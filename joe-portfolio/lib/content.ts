@@ -70,10 +70,17 @@ export const projects = [
     description: "Checks that a vendor is real, and what independent sources say about it.",
     tags: ["TypeScript", "Next.js", "Exa", "Claude"],
   },
+  {
+    slug: "hardperf",
+    name: "HardPerf",
+    status: "2025",
+    description: "Estimates whether a model will fit in GPU memory before you train it.",
+    tags: ["Python"],
+  },
 ]
 
 // Empty slots shown after the projects above. Lower this as projects are added.
-export const projectPlaceholders = 3
+export const projectPlaceholders = 2
 
 export const posts = [
   {
