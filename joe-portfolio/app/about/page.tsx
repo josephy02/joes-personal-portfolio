@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import Image from "next/image"
 import Link from "next/link"
 
 import { ContactForm } from "@/components/contact-form"
@@ -10,7 +11,7 @@ export const metadata: Metadata = { title: "About — Joseph Yared" }
 export default function AboutPage() {
   return (
     <div className="mx-auto w-full max-w-[720px] px-5 pb-24 pt-14 md:pb-32 md:pt-24">
-      <div className="h-20 w-20 rounded-full bg-[linear-gradient(140deg,#E7A3C6_0%,#D9773A_55%,#7B67C2_100%)]" aria-hidden />
+      <Image src="/images/joseph-yared.jpg" alt="Joseph Yared" width={320} height={320} priority className="h-24 w-24 rounded-full" />
 
       <h1 className="mt-8 font-serif text-[2.1rem] leading-[1.15] md:text-[2.5rem]">
         Intelligent systems for complex problems.
@@ -61,7 +62,7 @@ export default function AboutPage() {
           I&apos;m always interested in challenging projects and collaborations. Whether you have a specific project in mind
           or just want to discuss possibilities, I&apos;d love to hear from you.
         </p>
-        <dl className="mt-8 grid gap-4 text-sm sm:grid-cols-3">
+        <dl className="mt-8 grid gap-4 text-sm sm:grid-cols-2">
           <div>
             <dt className="text-faint">Email</dt>
             <dd className="mt-1">
@@ -73,14 +74,6 @@ export default function AboutPage() {
             <dd className="mt-1">
               <Link href={links.linkedin} target="_blank" rel="noreferrer" className="hover:text-accent-ink">
                 in/josephyared
-              </Link>
-            </dd>
-          </div>
-          <div>
-            <dt className="text-faint">Phone</dt>
-            <dd className="mt-1">
-              <Link href={`tel:${links.phone}`} className="hover:text-accent-ink">
-                {links.phone}
               </Link>
             </dd>
           </div>

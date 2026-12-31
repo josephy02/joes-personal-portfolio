@@ -20,6 +20,7 @@ export const metadata: Metadata = {
     siteName: "Joseph Yared",
     type: "website",
   },
+  twitter: { card: "summary_large_image" },
 }
 
 export default function RootLayout({

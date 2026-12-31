@@ -2,14 +2,13 @@
 
 export const links = {
   email: "josephyared0@gmail.com",
-  phone: "206-218-4825",
   github: "https://github.com/josephy02",
   linkedin: "https://linkedin.com/in/josephyared",
   substack: "https://josephyared.substack.com",
 }
 
 export const about =
-  "I'm an AI Engineer at T-Mobile, building direct-to-consumer AI experiences within the IntentCX team. My work centers on creating intelligent, production-ready systems that make every customer interaction more natural, personal, and efficient. I'm driven by the belief that artificial intelligence can meaningfully enhance how people connect with technology. From designing conversational agents to deploying multimodal models at scale, I focus on turning cutting-edge AI into intuitive, impactful products that truly serve people. My goal is not just to push the boundaries of what's possible—but to make those innovations accessible, reliable, and human-centered."
+  "I'm an AI engineer at T-Mobile, where I work on IntentCX, the customer experience platform we're building with OpenAI. Most of my time goes into speech-to-speech customer service and the AI inside the T-Life app. Before that, I worked on memory analysis for AI models at SK hynix, founded a startup that turned cooking videos into personalized recipes, and did computer vision research at the University of Washington. I like building agentic systems, and I care about whether they hold up once real people use them."
 
 export const experiences = [
   {
@@ -42,7 +41,7 @@ export const experiences = [
   {
     slug: "university-of-washington",
     status: "Research 2024",
-    title: "Computer Vision Researcher Engineer",
+    title: "Computer Vision Research Engineer",
     company: "University of Washington",
     location: "Seattle, WA",
     period: "Jan 2024 – Dec 2024",
