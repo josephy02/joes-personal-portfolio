@@ -10,7 +10,7 @@ const contents = [
   ["split", "Splitting it across GPUs"],
   ["serving", "Serving a 13B model"],
   ["measure", "Theory and hardware"],
-  ["status", "Where it stands"],
+  ["next", "What comes next"],
 ]
 
 const growth = [
@@ -368,11 +368,10 @@ export function SKHynixArticle() {
             </Prose>
           </Section>
 
-          <Section id="status" n={7} title="Where it stands">
+          <Section id="next" n={7} title="What comes next">
             <Prose>
-              <p>We submitted the paper to IPDPS, a conference on parallel and distributed computing. It wasn&apos;t accepted.</p>
               <p>
-                Its main limit is that the two cases above are calculations. The next step would be to run the same setups on real hardware
+                The paper&apos;s main limit is that the two cases above are calculations. The next step would be to run the same setups on real hardware
                 and publish the predictions next to the measurements.
               </p>
               <p>
