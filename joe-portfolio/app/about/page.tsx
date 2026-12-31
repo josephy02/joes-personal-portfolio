@@ -11,7 +11,7 @@ export const metadata: Metadata = { title: "About — Joseph Yared" }
 export default function AboutPage() {
   return (
     <div className="mx-auto w-full max-w-[720px] px-5 pb-24 pt-14 md:pb-32 md:pt-24">
-      <Image src="/images/joseph-yared.jpg" alt="Joseph Yared" width={320} height={320} priority className="h-24 w-24 rounded-full" />
+      <Image src="/images/joseph-yared.jpg" alt="Joseph Yared" width={400} height={400} priority className="h-28 w-28 rounded-full object-cover" />
 
       <h1 className="mt-8 font-serif text-[2.1rem] leading-[1.15] md:text-[2.5rem]">
         Intelligent systems for complex problems.
