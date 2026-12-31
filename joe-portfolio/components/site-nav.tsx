@@ -3,7 +3,6 @@
 import Link from "next/link"
 import { usePathname } from "next/navigation"
 import { ThemeToggle } from "@/components/theme-toggle"
-import { projects } from "@/lib/content"
 
 const items = [
   { href: "/", label: "Work" },
@@ -13,9 +12,7 @@ const items = [
 ]
 
 function isActive(pathname: string, href: string) {
-  const onProject = projects.some((p) => pathname === `/work/${p.slug}`)
-  if (href === "/") return pathname === "/" || (pathname.startsWith("/work") && !onProject)
-  if (href === "/projects" && onProject) return true
+  if (href === "/") return pathname === "/" || pathname.startsWith("/work")
   return pathname.startsWith(href)
 }
 

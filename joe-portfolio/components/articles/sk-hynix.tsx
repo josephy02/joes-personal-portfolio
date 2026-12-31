@@ -376,7 +376,7 @@ export function SKHynixArticle() {
                 and publish the predictions next to the measurements.
               </p>
               <p>
-                I kept going with the idea on my own. <Link href="/work/hardperf" className="text-ink underline decoration-line underline-offset-4 hover:decoration-ink">HardPerf</Link>{" "}
+                I kept going with the idea on my own. <Link href="/projects/hardperf" className="text-ink underline decoration-line underline-offset-4 hover:decoration-ink">HardPerf</Link>{" "}
                 is a personal project that grew out of this work.
               </p>
             </Prose>

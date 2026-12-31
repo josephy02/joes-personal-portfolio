@@ -2,7 +2,7 @@ import type { Metadata } from "next"
 import Link from "next/link"
 
 import { ProjectGrid } from "@/components/project-grid"
-import { links, projectPlaceholders, projects } from "@/lib/content"
+import { links } from "@/lib/content"
 
 export const metadata: Metadata = { title: "Projects — Joseph Yared" }
 
@@ -18,7 +18,7 @@ export default function ProjectsPage() {
         .
       </p>
       <div className="mt-10">
-        <ProjectGrid projects={projects} placeholders={projectPlaceholders} />
+        <ProjectGrid />
       </div>
     </div>
   )

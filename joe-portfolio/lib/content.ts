@@ -79,9 +79,6 @@ export const projects = [
   },
 ]
 
-// Empty slots shown after the projects above. Lower this as projects are added.
-export const projectPlaceholders = 2
-
 export const posts = [
   {
     title: "The Weight of Becoming",
@@ -90,14 +87,3 @@ export const posts = [
     href: `${links.substack}/p/the-weight-of-becoming`,
   },
 ]
-
-export type Experience = (typeof experiences)[number]
-export type Project = (typeof projects)[number]
-
-export function findWork(slug: string) {
-  const experience = experiences.find((e) => e.slug === slug)
-  if (experience) return { kind: "experience" as const, item: experience }
-  const project = projects.find((p) => p.slug === slug)
-  if (project) return { kind: "project" as const, item: project }
-  return null
-}
