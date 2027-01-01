@@ -32,10 +32,19 @@ export default async function ProjectDetailPage({ params }: { params: Params }) 
   const Body = bodies[slug]
   if (index === -1 || !Body) notFound()
 
+  const item = projects[index]
   const next = projects[(index + 1) % projects.length]
 
   return (
-    <ArticlePage back={{ href: "/projects", label: "Projects" }} next={{ href: `/projects/${next.slug}`, label: next.name }}>
+    <ArticlePage
+      slug={slug}
+      name={item.name}
+      details={[item.tags.join(", "), item.status]}
+      title={articles[slug].headline}
+      links={item.links}
+      back={{ href: "/projects", label: "Projects" }}
+      next={{ href: `/projects/${next.slug}`, label: next.name }}
+    >
       <Body />
     </ArticlePage>
   )

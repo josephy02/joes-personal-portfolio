@@ -1,4 +1,4 @@
-// Titles and summaries for cards and page metadata. The articles are in components/articles.
+// Titles and summaries for cards, article headers and page metadata. The article bodies are in components/articles.
 export const articles: Record<string, { headline: string; dek: string }> = {
   "t-mobile": {
     headline: "Customer service you can talk to",

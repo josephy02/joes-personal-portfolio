@@ -36,10 +36,18 @@ export default async function WorkDetailPage({ params }: { params: Params }) {
   const Body = bodies[slug]
   if (index === -1 || !Body) notFound()
 
+  const item = experiences[index]
   const next = experiences[(index + 1) % experiences.length]
 
   return (
-    <ArticlePage back={{ href: "/", label: "Work" }} next={{ href: `/work/${next.slug}`, label: next.company }}>
+    <ArticlePage
+      slug={slug}
+      name={item.company}
+      details={[item.title, item.location, item.period]}
+      title={articles[slug].headline}
+      back={{ href: "/", label: "Work" }}
+      next={{ href: `/work/${next.slug}`, label: next.company }}
+    >
       <Body />
     </ArticlePage>
   )

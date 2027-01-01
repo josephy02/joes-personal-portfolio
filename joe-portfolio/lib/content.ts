@@ -68,6 +68,10 @@ export const projects = [
     status: "2026",
     description: "Checks that a vendor is real, and what independent sources say about it.",
     tags: ["TypeScript", "Next.js", "Exa", "Claude"],
+    links: [
+      { label: "Try the demo", href: "https://vetted-gold-pi.vercel.app/?demo=cached" },
+      { label: "Source code", href: `${links.github}/vetted` },
+    ],
   },
   {
     slug: "hardperf",
@@ -75,6 +79,7 @@ export const projects = [
     status: "2025",
     description: "Estimates whether a model will fit in GPU memory before you train it.",
     tags: ["Python"],
+    links: [{ label: "Source code", href: `${links.github}/HardPerf` }],
   },
 ]
 
